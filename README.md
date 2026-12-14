@@ -6,6 +6,5 @@
 
 <h2>
 
- 
-<a href = 'https://www.youtube.com/channel/UCTqVPjBUrZq9L5zxBHVmRJA'> <img width = '64px' align= 'center' src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"/></a> 
-<a href = 'https://kombton.angelz.cc/'> <img width = '64px' align= 'center' src="https://kombton.angelz.cc/assets/pfp2.png"/></a> 
+<a href='https://angelz.cc/'> <img width='64px' align='center' src='https://angelz.cc/img/angelz_white_trans.png'/></a>
+<a href='https://kombton.angelz.cc/'> <img width='64px' align='center' src='https://kombton.angelz.cc/assets/pfp2.png'/></a>
